@@ -1,0 +1,12 @@
+# 資料與提交檔（資料請從 Kaggle 下載，見 README）
+data/
+*.csv
+
+# 練習用的草稿 notebook
+notebooks/titanic1.ipynb
+notebooks/titanic2.ipynb
+notebooks/titanic3.ipynb
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
